@@ -1,5 +1,5 @@
 #### _What's the Enjin Requester?_
-The Enjin Requester was a utility designed to give Java applications more accessibility to the Enjin API 
+The Enjin Requester was a utility designed to give Java applications more accessibility to the Enjin API.
 
 #### _How do I use the Enjin Requester?_
 **The major steps are:**
