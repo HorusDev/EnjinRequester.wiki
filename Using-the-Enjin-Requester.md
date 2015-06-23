@@ -39,7 +39,7 @@ EnjinRequester.enable("http://yourenjinsite.com");
 
 Each category of the API is a class and you they're all static methods. For every API method that returns data, it returns a RequestResponse (object) and for every API method that returns nothing, it returns simply a RequestResult (enum). A RequestResponse contains both a RequestResponse value and the data if successful. It's always recommended that you verify the success.
 
-For a detailed switch you can use (see the full source from [https://github.com/HorusDev/EnjinRequester/blob/master/src/test/java/com/horusdev/requestertest/Example.java](https://github.com/HorusDev/EnjinRequester/blob/master/src/test/java/com/horusdev/requestertest/Example.java)):
+For a detailed switch you can use (see the full source from [the example](https://github.com/HorusDev/EnjinRequester/blob/master/src/test/java/com/horusdev/requestertest/Example.java)):
 
 ```java
 switch (response.getResult()) {
@@ -67,7 +67,7 @@ if (!response.isSuccessful())
             return;
 ```
 
-In a complete method, it looks like (see the full source from [https://github.com/HorusDev/EnjinRequester/blob/master/src/test/java/com/horusdev/requestertest/Example.java](https://github.com/HorusDev/EnjinRequester/blob/master/src/test/java/com/horusdev/requestertest/Example.java)):
+In a complete method, it looks like (see the full source from [the example](https://github.com/HorusDev/EnjinRequester/blob/master/src/test/java/com/horusdev/requestertest/Example.java)):
 
 ```java
      /**
