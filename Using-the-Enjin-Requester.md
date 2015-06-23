@@ -3,9 +3,9 @@ The Enjin Requester was a utility designed to give Java applications a more acce
 
 #### _How do I use the Enjin Requester?_
 **The major steps are:**
-1. Adding the Enjin Requester as a Maven dependency
-2. Enabling
-3. Making requests
+* [Adding as a Maven dependency](https://github.com/HorusDev/EnjinRequester/wiki/Using-the-Enjin-Requester#adding-as-a-maven-dependency)
+* [Enabling the requester](https://github.com/HorusDev/EnjinRequester/wiki/Using-the-Enjin-Requester#enabling-the-requester)
+* [Making use of the requester](https://github.com/HorusDev/EnjinRequester/wiki/Using-the-Enjin-Requester#making-use-of-the-requester)
 
 ## Adding as a Maven dependency
 In case you didn't know, Maven is a great tool for working with and compiling third-party software. In terms of getting started with it, you should seek a tutorial. Most IDEs have Maven support out of the box.
